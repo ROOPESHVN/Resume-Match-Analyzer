@@ -1,0 +1,25 @@
+resume-match-analyzer/
+│
+├── public/
+│   └── favicon.svg
+│
+├── src/
+│   ├── components/
+│   │   ├── Analyzer.tsx
+│   │   ├── Results.tsx
+│   │   └── ScoreCircle.tsx
+│   │
+│   ├── utils/
+│   │   └── analyzer.ts
+│   │
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── style.css
+│
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── README.md
+├── LICENSE
+└── .gitignore
