@@ -1,0 +1,155 @@
+ResumeMatch – Resume Match Analyzer
+
+A modern, responsive web application that analyzes resumes against job descriptions and identifies matching keywords, missing skills, and opportunities for improvement.
+
+Features
+Upload resumes in PDF, DOCX, and TXT formats.
+Paste resume text directly.
+Paste job descriptions.
+Calculate a resume-to-job keyword match score.
+Identify matching keywords.
+Identify missing keywords.
+Receive resume improvement recommendations.
+Download analysis reports.
+Responsive interface for desktop, tablet, and mobile.
+Client-side document processing.
+No backend or database required.
+Tech Stack
+React 18
+TypeScript
+Vite
+CSS3
+Lucide React
+PDF.js
+Mammoth
+Prerequisites
+
+Install the following:
+
+Node.js 20 or newer
+npm
+Visual Studio Code (recommended)
+
+Check your installations:
+
+bash
+node -v
+npm -v
+
+Installation
+1. Clone the repository
+bash
+git clone https://github.com/YOUR_USERNAME/resume-match-analyzer.git
+
+2. Navigate into the project
+bash
+cd resume-match-analyzer
+
+3. Install dependencies
+bash
+npm install
+
+4. Start the development server
+bash
+npm run dev
+
+5. Open in your browser
+
+Visit:
+
+text
+http://localhost:5173
+
+Production Build
+
+Create an optimized production build:
+
+bash
+npm run build
+
+
+Preview the production build:
+
+bash
+npm run preview
+
+
+The generated production files are stored in:
+
+text
+dist/
+
+How to Use
+Open ResumeMatch in your browser.
+Upload a PDF, DOCX, or TXT resume, or paste resume text.
+Paste the target job description.
+Click Analyze Resume Match.
+Review your compatibility score.
+Check matched and missing keywords.
+Follow the improvement recommendations.
+Download your analysis report.
+Project Structure
+text
+resume-match-analyzer/
+├── public/
+│   └── favicon.svg
+├── src/
+│   ├── components/
+│   │   ├── Analyzer.tsx
+│   │   ├── Results.tsx
+│   │   └── ScoreCircle.tsx
+│   ├── utils/
+│   │   └── analyzer.ts
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── style.css
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── README.md
+├── LICENSE
+└── .gitignore
+
+How Matching Works
+
+The application uses a keyword-based matching algorithm.
+
+Extracts text from the resume.
+Identifies relevant keywords in the job description.
+Checks whether those keywords appear in the resume.
+Calculates the percentage of matched keywords.
+Displays matched and missing keywords.
+Generates improvement suggestions.
+Match Score Formula
+text
+Match Score =
+(Matched Keywords / Total Detected Keywords) × 100
+
+
+The score is an indicative keyword coverage measure, not a prediction of actual ATS performance.
+
+Privacy
+
+Resume files are processed locally in the browser.
+
+The application does not require an account, backend, or database. It does not intentionally upload resume contents to a remote server.
+
+The Google Fonts stylesheet is an external resource used for typography.
+
+Limitations
+Scanned PDFs without selectable text require OCR, which is not included.
+Keyword matching does not understand every synonym or contextual meaning.
+A high score does not guarantee an interview or job offer.
+Recommendations are rule-based rather than AI-generated.
+License
+
+This project is licensed under the MIT License.
+
+See the LICENSE file for details.
+
+Author
+
+Created as a Resume Match Analyzer project.
+
+Contributions and improvements are welcome.
